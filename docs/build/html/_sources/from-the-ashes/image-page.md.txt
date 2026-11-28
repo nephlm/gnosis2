@@ -16,3 +16,6 @@ orphan: true
 ```{image} /_static/ashes/sastha3.jpg
 ```
 
+```{image} /_static/ashes/mothership.jpg
+```
+
